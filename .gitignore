@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large/generated design outputs
+designs/backbones/*
+designs/sequences/*
+designs/top_candidates/*
+data/processed/*
+
+# Keep folder structure
+!designs/backbones/.gitkeep
+!designs/sequences/.gitkeep
+!designs/top_candidates/.gitkeep
+!data/processed/.gitkeep
